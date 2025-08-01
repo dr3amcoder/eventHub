@@ -1,6 +1,7 @@
 # 🎉 Event Hub
 
-> A social space for tech lovers to **discover**, **share**, and **connect** through curated events that inspire growth and spark meaningful conversations.
+> A social space for tech lovers to **discover**, **share**, and **connect** through curated events that <br>
+inspire growth and spark meaningful conversations.<br>
 ![event ticket gif](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExdTcwMGwzbHFhMTZobDkxbWNkeWpzaXB0Y2FoNGlmMjMyOGZyaW1xeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Tx2YBHWSH1Ef1Xo7ME/giphy.gif)
 
 ## Developer's note
